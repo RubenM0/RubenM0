@@ -36,6 +36,7 @@ I code (I think) and like to customise anything I can get my hands on
 * Make a game engine
 * Learn a graphics API
 * Try doing some cool stuff with AI
+* Trying different AI models by seeing their agents capabilities and creating sets of skills, subagents and agents
 
 ### Other stuff
 https://swizzyid.itch.io/
