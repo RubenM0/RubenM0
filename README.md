@@ -4,9 +4,9 @@ I code (I think) and like to customise anything I can get my hands on
 ### Fun stuff I've worked on
 
 * PlayerMovement ➜ C# scripts for the foundations of my player movement in Unity3D projects
-* unity-linux-auto-refresh-fix ➜ A Unity Editor package and script (specifically for Linux) that fixes the auto recompiling of scripts 
-* omarchy-cursor-style-submenu ➜ An Omarchy customisation submenu for your cursor
-* hyprland-rice ➜ My own custom Hyprland rice (to be released)
+* unity-linux-auto-refresh-fix ➜ A Unity Editor package and script (specifically for Linux) that fixes the auto recompiling of scripts not triggering
+* omarchy-cursor-style-submenu ➜ An Omarchy apperance submenu to change your cursor style and size
+* main-dotfiles ➜ My own custom Hyprland rice dotfiles
 * GPUReader ➜ A Python program for Arch Linux that displays all current graphics cards and suggests drivers to install (to be released)
 
 ### Languages & tools
@@ -31,7 +31,7 @@ I code (I think) and like to customise anything I can get my hands on
 ### Future plans and ideas
 
 * Make games
-* Finish my hyprland rice
+* Improve my hyprland rice
 * Make more scripts for Linux
 * Make a game engine
 * Learn a graphics API
